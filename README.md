@@ -1,20 +1,33 @@
-# About Me
+# Thanuja Duvvuru Portfolio
 
-I'm Thanuja, an engineering student. This repository is my portfolio for documenting coursework, coding practice, and projects as I learn.
+This repository contains my responsive personal portfolio for Activity 12: Portfolio Building.
 
-## Skills I'm Learning
-- Python
-- Java
+## About Me
 
-## My Interests
-- Software development and building useful applications
-- Exploring new technologies
+I'm Thanuja Duvvuru, a second-year B.Tech Computer Science and Engineering student at REVA University.
 
-## My Goals
-- Build practical projects and grow as a software developer
-- Improve my programming skills and build real-world applications
+## Technical Skills
+
+- C and Java
+- HTML, CSS, and JavaScript
+- MySQL and SQL
+- Git, GitHub, and Visual Studio Code
+- Object-Oriented Programming
+- Data Structures and Algorithms
+- Problem Solving
 
 ## Projects
 
+- Personal Portfolio Website: A single-page portfolio created with HTML, CSS, and JavaScript.
 - CommunityConnect: A platform for sharing and coordinating local community resources.
-- Portfolio Website: A personal website to showcase my skills, interests, and projects.
+
+## Goals
+
+- Strengthen programming fundamentals
+- Practice problem solving
+- Build practical software projects
+- Prepare for software development internships and future roles
+
+## Run Locally
+
+Open `index.html` in a browser.
